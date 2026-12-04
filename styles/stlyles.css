@@ -1,0 +1,278 @@
+/*
+Color scheme for this site:
+#3D358D - navy
+#86C6ED - light blue 
+#FEE35D - yellow
+#F58220 - orange
+#A68462 - brown 
+*/
+            body{
+                font-size: 1em;
+                font-weight: normal;
+                color: #3D358D;
+                text-align: left;
+                font-family: Archivo, Tahoma, Verdana, Arial;
+                margin:0 auto;
+                width:80%;
+            }
+            h2{
+                color:#A68462;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif, sans-serif;
+                font-weight: bold;
+                font-size: 2em; 
+                font-style: italic;
+                border: 5px ridge #F58220;
+                padding: 2px; 
+            }
+            ul{ 
+                background-color:#86c5ed96; 
+                color: #F58220;
+                margin: 50px;
+                padding: 30px;
+                border: 0.5px solid #86C6ED; 
+                border-radius: 12px;
+                flex-direction: column;
+                display: flex;
+                font-size: 1em;
+                justify-content: center;
+                text-decoration: none;
+            }
+
+            p{
+                line-height: 2em;
+            }
+            h3{ color: black;
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+                font-size: 2em;
+                }
+          main{
+            background-color:#fee35d59; 
+            border: 10px dotted #FEE35D;
+            padding: 15px;
+          }
+          table{ 
+            background-color:#fee35d59; 
+            margin:50px;
+            padding: 15px;
+            border: 10px dotted #FEE35D;
+        }
+        p#alert{
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 48px;
+            color: red;
+            background-color: #86c5ed96;
+            padding: 2px;
+        }
+        .temp{
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: red;
+            font-style: italic;
+        }
+        a{
+            color: #F58220;
+            text-decoration: none;
+        }
+    
+        .banner img
+        {
+            display: block;
+            height: auto;
+            width:100%;
+        }
+       ul#navigation li a {
+            color: #3D358D;
+            font-size: 1.5em;
+            padding:5px;
+            margin:20px;
+            background-color: white;
+            border: #86C6ED solid 1px;
+            text-decoration: none;
+            border-radius: 10px;
+        }
+
+        a:visited {
+            color: #000000;
+        }
+
+        ul#navigation li a:hover,ul#navigation li a:focus {
+            background-color: #A68462;
+            color: white;
+        }
+
+        div#info{
+            width: 100%;
+            height:auto;
+            font-size: 30px; 
+            text-decoration: none;
+            display:block;
+            margin: 10px;
+     
+    }
+       div#info li{
+            list-style: none;
+            margin: 5px;
+        }
+          div#info li a{
+            list-style: none;
+            margin: 5px;
+        }
+        div#class{
+            width: 100%;
+            height:auto;
+            font-size: 30px; 
+            text-decoration: none;
+            display:block;
+            margin: 10px;
+    
+        }
+        div#class li{
+            list-style: none;
+            margin: 5px;
+        }
+        div#class li a{
+            list-style: none;
+            margin: 5px;
+        }
+        
+        section
+        {
+            display: inline-flex;  
+            justify-content: center;
+        }
+
+        div#skip{
+            border: 2px solid #3D358D;
+            width:125px;
+            padding: 5px;
+        }
+        ul#navigation li{
+            list-style: none;
+            margin: 5px;
+        }
+        ul#navigation a:hover {
+            background-color:black;
+        }
+
+         ul#navigation
+        {
+            text-decoration: none;
+            display: flex;
+            flex-direction: row;
+            gap:10px;
+            flex-wrap: wrap;
+            margin: 10px;
+            padding:10px;
+            justify-content: center;
+        }
+        ------------ About
+        ul.info
+        {
+            text-decoration: none;
+            font-size: 1em;
+        }
+        ------------ Photography
+        img 
+        {
+            max-width: 100%;
+            height: auto;
+
+        }
+        section.gallery 
+        {
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap:30px;
+            flex-direction: column;
+        }
+       
+      ---------------- Contact
+        section.information
+        {
+            text-decoration: none;
+            font-size: 1em;
+        }
+        section.connect a
+        {
+           color: white;
+           text-decoration: none;
+           display: block;
+        }
+
+         section.contact a{
+           color: white;
+           text-decoration: none;
+           display: block;
+        }
+     
+        section.information
+        {
+            display: grid;
+            grid-template-columns: 1fr 1fr;  
+            gap:20px;
+            flex-direction: row;
+        }
+    
+        section.connect{
+            display:block;
+            background-color:#A68462;
+            margin: 5px;
+            padding: 20px;
+            border: #A68462 solid 1px;
+            border-radius: 10px;
+            color:white;
+            position: relative;
+          }
+
+           section.contact{
+            display:block;
+            background-color:#A68462;
+            margin: 5px;
+            padding: 20px;
+            border: #A68462 solid 1px;
+            border-radius: 10px;
+            color:white;
+          }
+           section.intro{
+            grid-column: span 2 ;
+            background-color:#3D358D;
+            margin: 5px;
+            padding: 20px;
+            border: #3D358D solid 1px;
+            border-radius: 10px;
+
+          }
+        p#element
+        {
+            position: absolute;
+            top: 10px;
+            right:10px;
+            border:#86C6ED solid 1px;
+            border-radius: 12px;
+            background-color:#86C6ED;
+        }
+
+@media (max-width: 768px)
+{
+   ul#navigation{
+        flex-direction: column;
+    }
+    section.information{
+        flex-direction: column;
+        display: flex;
+    }
+    section.gallery  {
+        display:flex;
+        flex-direction: column;
+    }
+    div#class {
+       
+        flex-direction: column;
+    }
+    div#info {
+    
+        flex-direction: column;
+    }
+    section.class{
+        flex-direction: column;
+    }
+}
